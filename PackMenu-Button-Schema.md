@@ -2,6 +2,8 @@ PackMenu lets users define additional menu buttons using a JSON format.
 Buttons are loaded as objects from a resource pack.
 Each button must be defined in it's own file.
 
+## Format Specification
+
 Each button may have the following keys.  Some keys are optional, but some are required.  In the section below, every possible key will be defined, as well as what type that key represents, and if that key is required or not.
 
 The format of this specification is `"key name": [Required / Optional] (Data Type) Description`
@@ -25,8 +27,38 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "hoverFontColor": [Optional] (Integer) The color of the text when hovered.  Must be a converted hex integer.
 ```
 
-Button Actions:
+### Additional Notes
+Certain values are marked as "Semi-Optional", which means that they are not necessarily required, but will generally be included.
+The `hoverU` and `hoverV` values are required if you want the button to change texture when hovered.
+The 'texture', 'texWidth', and 'texHeight' all default to values for vanilla's widgets.png file, but if you use any other texture, you should change these.
 
+The `langKey` value will be translated, so using this will require a translation to be provided in an `en_us.json` file.
+
+## Button Actions
+Button Actions are a predefined set of things that PackMenu buttons can do.
+Each Action may have an additional value for the `"data"` key associated with it.
+The types of actions are as follows:
+* `CONNECT_TO_SERVER`
+* * Data: Server IP Address as a String.
+* `LOAD_WORLD` (Not Implemented)
+* `RELOAD`
+* `OPEN_GUI`
+* * Data: GUI Type as a String.  GUI Types are defined below.
+* `OPEN_URL`
+* * Data: URL to open as a String.
+* `QUIT`
+
+### GUI Types
+Used for the `OPEN_GUI` Button Action, these are identifiers for the various types of menus that PackMenu can open.
+The GUI Types are as follows:
+* `SINGLEPLAYER`
+* `MULTIPLAYER`
+* `MODS`
+* `LANGUAGE`
+* `OPTIONS`
+* `ACCESSIBILITY`
+
+## Examples
 
 Examples are provided in the generated resource pack for all vanilla buttons.
 The following example is the Akliz Hosting button from the ATM 5 Menu.
