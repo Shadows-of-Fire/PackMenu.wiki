@@ -13,16 +13,17 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "y": [Required] (Integer) Y offset from the center of the screen.
 "width": [Required] (Integer) Width of this button.
 "height": [Required] (Integer) Height of this button.
-"langKey": [Optional] (String) Language key of the text to draw on this button.
-"action": [Required] (String) What happens when this button is clicked.  See "Button Actions" below.
-"data": [Optional] (Variable Type) Additional data depending on the value of "action".  See "Button Actions" below.
+"texture": [Semi-Optional] (String) The texture that this button will draw from.  Defaults to vanilla's widgets.png
 "u": [Optional] (Integer) The texture X coordinate of where the button will begin drawing from.
 "v": [Optional] (Integer) The texture Y coordinate of where the button will begin drawing from.
 "hoverU": [Semi-Optional] (Integer) The texture X coordinate of where the button will draw from when hovered.
 "hoverV": [Semi-Optional] (Integer) The texture Y coordinate of where the button will draw from when hovered.
 "texWidth": [Semi-Optional] (Integer) The width of the texture file that this button is sourced to.
 "texHeight": [Semi-Optional] (Integer) The height of the texture file that this button is sourced to.
-"texture": [Semi-Optional] (String) The texture that this button will draw from.  Defaults to vanilla's widgets.png
+"widgets": [Optional] (Boolean) If you are using a widgets.png texture file or not.  Defaults to true if "texture" contains the word widgets.
+"langKey": [Optional] (String) Language key of the text to draw on this button.
+"action": [Required] (String) What happens when this button is clicked.  See "Button Actions" below.
+"data": [Optional] (Variable Type) Additional data depending on the value of "action".  See "Button Actions" below.
 "fontColor": [Optional] (Integer) The color of the text on this button.  Must be a converted hex color integer.
 "hoverFontColor": [Optional] (Integer) The color of the text when hovered.  Must be a converted hex integer.
 ```
