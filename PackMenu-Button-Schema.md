@@ -26,6 +26,7 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "data": [Optional] (Variable Type) Additional data depending on the value of "action".  See "Button Actions" below.
 "fontColor": [Optional] (Integer) The color of the text on this button.  Must be a converted hex color integer.
 "hoverFontColor": [Optional] (Integer) The color of the text when hovered.  Must be a converted hex integer.
+"anchor": [Semi-Optional] (String) The anchor point of this button. See "Anchor Points" below.
 ```
 
 ### Additional Notes
@@ -34,6 +35,22 @@ The `hoverU` and `hoverV` values are required if you want the button to change t
 The 'texture', 'texWidth', and 'texHeight' all default to values for vanilla's widgets.png file, but if you use any other texture, you should change these.
 
 The `langKey` value will be translated, so using this will require a translation to be provided in an `en_us.json` file.
+
+## Anchor Points
+PackMenu elements can be anchored at different points on the screen, indicating where their coordinates will be before offsets.  Currently, the following anchor points exists:
+* `TOP_LEFT`
+* `TOP_CENTER`
+* `TOP_RIGHT`
+* `MIDDLE_LEFT`
+* `MIDDLE_CENTER`
+* `MIDDLE_RIGHT`
+* `BOTTOM_LEFT`
+* `BOTTOM_CENTER`
+* `BOTTOM_RIGHT`
+* `DEFAULT`
+* `DEFAULT_LOGO`
+
+The `DEFAULT` and `DEFAULT_LOGO` values correspond to magic numbers that dictate where the anchor points were before the definition of this system.  They remain the default locations as to not break existing setups.
 
 ## Button Actions
 Button Actions are a predefined set of things that PackMenu buttons can do.
