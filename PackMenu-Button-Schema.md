@@ -27,6 +27,8 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "fontColor": [Optional] (Integer) The color of the text on this button.  Must be a converted hex color integer.
 "hoverFontColor": [Optional] (Integer) The color of the text when hovered.  Must be a converted hex integer.
 "anchor": [Semi-Optional] (String) The anchor point of this button. See "Anchor Points" below.
+"textXOffset": [Optional] (Integer) X Offset for text drawn on this button.  Defaults to 0.
+"textYOffset": [Optional] (Integer) Y Offset for text drawn on this button.  Defaults to -4.
 ```
 
 ### Additional Notes
