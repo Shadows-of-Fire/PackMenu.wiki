@@ -29,6 +29,7 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "anchor": [Semi-Optional] (String) The anchor point of this button. See "Anchor Points" below.
 "textXOffset": [Optional] (Integer) X Offset for text drawn on this button.  Defaults to 0.
 "textYOffset": [Optional] (Integer) Y Offset for text drawn on this button.  Defaults to -4.
+"dropShadow": [Optional] (Boolean) If the text on the button will be drawn with a drop shadow or not.
 ```
 
 ### Additional Notes
