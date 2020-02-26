@@ -100,6 +100,9 @@ The following example is the Akliz Hosting button from the ATM 5 Menu.
 	"texHeight": 60,
 	"texture": "atm:textures/akliz.png",
 	"fontColor": 0,
-	"hoverFontColor": 1140326
+	"hoverFontColor": 1140326,
+	"dropShadow": false,
+	"textXOffset": 5,
+	"textYOffset": -6
 }
 ```
