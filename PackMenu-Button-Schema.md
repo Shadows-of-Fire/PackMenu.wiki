@@ -35,7 +35,7 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 ### Additional Notes
 Certain values are marked as "Semi-Optional", which means that they are not necessarily required, but will generally be included.
 The `hoverU` and `hoverV` values are required if you want the button to change texture when hovered.
-The 'texture', 'texWidth', and 'texHeight' all default to values for vanilla's widgets.png file, but if you use any other texture, you should change these.
+The `texture`, `texWidth`, and `texHeight` all default to values for vanilla's widgets.png file, but if you use any other texture, you should change these.
 
 The `langKey` value will be translated, so using this will require a translation to be provided in an `en_us.json` file.
 
