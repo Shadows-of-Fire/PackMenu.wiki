@@ -30,6 +30,7 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "textXOffset": [Optional] (Integer) X Offset for text drawn on this button.  Defaults to 0.
 "textYOffset": [Optional] (Integer) Y Offset for text drawn on this button.  Defaults to -4.
 "dropShadow": [Optional] (Boolean) If the text on the button will be drawn with a drop shadow or not.
+"active": [Optional] (Boolean) Determines if this button is clickable.  If disabled, the button cannot be interacted with.
 ```
 
 ### Additional Notes
