@@ -69,6 +69,7 @@ The types of actions are as follows:
 * `OPEN_URL`
 * * Data: URL to open as a String.
 * `QUIT`
+* `NONE`
 
 ### GUI Types
 Used for the `OPEN_GUI` Button Action, these are identifiers for the various types of menus that PackMenu can open.
