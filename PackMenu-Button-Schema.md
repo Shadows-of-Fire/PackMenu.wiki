@@ -24,8 +24,8 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "langKey": [Optional] (String) Language key of the text to draw on this button.
 "action": [Required] (String) What happens when this button is clicked.  See "Button Actions" below.
 "data": [Optional] (Variable Type) Additional data depending on the value of "action".  See "Button Actions" below.
-"fontColor": [Optional] (Integer) The color of the text on this button.  Must be a converted hex color integer.
-"hoverFontColor": [Optional] (Integer) The color of the text when hovered.  Must be a converted hex integer.
+"fontColor": [Optional] (Integer) The color of the text on this button.  See notes on colors.
+"hoverFontColor": [Optional] (Integer) The color of the text when hovered.  See notes on colors.
 "anchor": [Semi-Optional] (String) The anchor point of this button. See "Anchor Points" below.
 "textXOffset": [Optional] (Integer) X Offset for text drawn on this button.  Defaults to 0.
 "textYOffset": [Optional] (Integer) Y Offset for text drawn on this button.  Defaults to -4.
@@ -39,6 +39,8 @@ The `hoverU` and `hoverV` values are required if you want the button to change t
 The `texture`, `texWidth`, and `texHeight` all default to values for vanilla's widgets.png file, but if you use any other texture, you should change these.
 
 The `langKey` value will be translated, so using this will require a translation to be provided in an `en_us.json` file.
+
+Any colors required by PackMenu must be provided as an integer.  This integer is obtained by converting a hexidecimal color to decimal.  This means that for example, the color white (0xFFFFFF) is represented as 16777215.  The color black (0x000000) is represented as 0.
 
 ## Anchor Points
 PackMenu elements can be anchored at different points on the screen, indicating where their coordinates will be before offsets.  Currently, the following anchor points exists:
