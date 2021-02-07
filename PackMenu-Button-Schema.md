@@ -65,6 +65,7 @@ The types of actions are as follows:
 * `CONNECT_TO_SERVER`
 * * Data: Server IP Address as a String.
 * `LOAD_WORLD` (Not Implemented)
+* `REALMS`
 * `RELOAD`
 * `OPEN_GUI`
 * * Data: GUI Type as a String.  GUI Types are defined below.
