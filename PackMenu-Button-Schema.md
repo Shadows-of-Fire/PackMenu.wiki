@@ -83,6 +83,7 @@ The GUI Types are as follows:
 * `LANGUAGE`
 * `OPTIONS`
 * `ACCESSIBILITY`
+* `RESOURCE_PACKS`
 
 ## Examples
 
