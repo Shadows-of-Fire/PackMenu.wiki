@@ -22,6 +22,7 @@ The format of this specification is `"key name": [Required / Optional] (Data Typ
 "texHeight": [Semi-Optional] (Integer) The height of the texture file that this button is sourced to.
 "widgets": [Optional] (Boolean) If you are using a widgets.png texture file or not.  Defaults to true if "texture" contains the word widgets.
 "langKey": [Optional] (String) Language key of the text to draw on this button.
+"hoverLangKey": [Optional] (String) Language key of the text to draw on this button when hovered.
 "action": [Required] (String) What happens when this button is clicked.  See "Button Actions" below.
 "data": [Optional] (Variable Type) Additional data depending on the value of "action".  See "Button Actions" below.
 "fontColor": [Optional] (Integer) The color of the text on this button.  See notes on colors.
