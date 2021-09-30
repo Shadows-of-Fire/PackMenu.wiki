@@ -85,6 +85,7 @@ The GUI Types are as follows:
 * `OPTIONS`
 * `ACCESSIBILITY`
 * `RESOURCE_PACKS`
+* `SUPPORTERS`
 
 ## Examples
 
