@@ -1,3 +1,5 @@
+### Note: This wiki is only for Minecraft 1.20 and earlier! Users of PackMenu for Minecraft 1.21 and higher should see [here](https://github.com/Shadows-of-Fire/PackMenu/blob/1.21/schema/JsonButton.md).
+
 PackMenu lets users define additional menu buttons using a JSON format.  
 Buttons are loaded as objects from a resource pack.
 Each button must be defined in it's own file.
